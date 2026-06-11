@@ -1,0 +1,111 @@
+body{
+  margin:0;
+  background:#0d1117;
+  color:#c9d1d9;
+  font-family:Consolas, monospace;
+  overflow-x:hidden;
+}
+
+  .hidden{
+  display:none !important;
+}
+
+#boot-screen{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.terminal{
+  width:700px;
+  background:#161b22;
+  border:1px solid #30363d;
+  border-radius:10px;
+  padding:30px;
+}
+
+#terminal-text{
+  min-height:180px;
+  white-space:pre-line;
+  line-height:1.8;
+}
+
+button{
+  background:#21262d;
+  color:#58a6ff;
+  border:1px solid #58a6ff;
+  padding:12px 24px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+button:hover{
+  box-shadow:0 0 15px #58a6ff;
+}
+
+.header{
+  background:#161b22;
+  padding:20px;
+  font-size:22px;
+  border-bottom:1px solid #30363d;
+}
+
+.files{
+  padding:30px;
+}
+
+.file{
+  background:#161b22;
+  padding:15px;
+  margin-bottom:10px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.file:hover{
+  transform:translateX(5px);
+  background:#21262d;
+}
+
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.7);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-content{
+  width:700px;
+  max-width:90%;
+  background:#161b22;
+  border-radius:10px;
+  padding:30px;
+  position:relative;
+}
+
+.close{
+  position:absolute;
+  right:20px;
+  top:15px;
+  cursor:pointer;
+  font-size:22px;
+}
+
+#file-content{
+  white-space:pre-line;
+  line-height:1.8;
+}
+
+#stars{
+  position:fixed;
+  inset:0;
+  background-image:
+  radial-gradient(white 1px, transparent 1px);
+  background-size:40px 40px;
+  opacity:.15;
+  z-index:-1;
+}
